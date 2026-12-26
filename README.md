@@ -6,7 +6,6 @@ A photo gallery app with powerful color adjustment and view features.
 3. Rich color adjustment effects, including split-tone HSL, color balance, etc.
 4. You can customize the album background and the number of albums/images displayed per column. Basically, you can customize everything you need.
 5. Supports Chinese, English, and Japanese.
-
 1.你可以将图库像卷轴一样打开，迅速浏览每一张图，并自定义图片的显示大小和视图方式。
 
 2.你可以自定义图片的滤镜，查看全局图片在某一调色设定下的预览效果（如在对比度50下的），并且将它们批量另存为应用此滤镜后的图片。可以保存某一调色设置为滤镜，并将其导出和读取。
